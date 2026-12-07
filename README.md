@@ -18,9 +18,9 @@
 ## 🙋‍♂️ About Me
 
 - 🎓 Pursuing **Bachelor of Information Systems (Hons.) Intelligent Systems Engineering** at UiTM Shah Alam
-- 🏆 **Dean's Award** recipient for 3 consecutive semesters
+- 🏆 **Dean's Award** recipient for 4 consecutive semesters
 - 💡 Passionate about **Data Analyst**, **Data Science**, **Machine Learning**, and **Intelligent Systems**
-- 🔍 Seeking industrial training from **September – December 2026**
+- 💼 Currently a **Technology & Digital Intern** at **Encorp Berhad** (Sep 2026 – Mar 2027)
 - 📫 Reach me at **khairulizzat0412@gmail.com**
 
 ---
@@ -53,7 +53,7 @@
 
 | Qualification | Institution | Year | Result |
 |---|---|---|---|
-| Bachelor of Information Systems (Hons.) Intelligent Systems Engineering | UiTM Shah Alam | 2024 – Present | CGPA 3.65 |
+| Bachelor of Information Systems (Hons.) Intelligent Systems Engineering | UiTM Shah Alam | 2024 – Present | CGPA 3.64 |
 | Diploma in Computer Science | UiTM Kampus Arau | 2022 – 2024 | CGPA 3.31 |
 
 ---
@@ -68,5 +68,5 @@
 ---
 
 <p align="center">
-  <i>Open to internship opportunities in Data Analyst, Data Science, Machine Learning & Intelligent Systems</i>
+  <i>Open to graduate opportunities in Data Analytics, Data Science, Machine Learning & AI from March 2027</i>
 </p>
