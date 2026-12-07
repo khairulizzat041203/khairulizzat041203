@@ -63,6 +63,7 @@
 - 🥇 Dean's Award — Session 1 2024/2025 (GPA 3.71)
 - 🥇 Dean's Award — Session 2 2024/2025 (GPA 3.58)
 - 🥇 Dean's Award — Session 1 2025/2026 (GPA 3.67)
+- 🥇 Dean's Award — Session 2 2025/2026 (GPA 3.65)
 
 ---
 
